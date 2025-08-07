@@ -1,0 +1,8 @@
+/Users/ganna/Desktop/BulkyWeb/obj/Debug/net8.0/BulkyWeb.csproj.AssemblyReference.cache
+/Users/ganna/Desktop/BulkyWeb/obj/Debug/net8.0/BulkyWeb.GeneratedMSBuildEditorConfig.editorconfig
+/Users/ganna/Desktop/BulkyWeb/obj/Debug/net8.0/BulkyWeb.AssemblyInfoInputs.cache
+/Users/ganna/Desktop/BulkyWeb/obj/Debug/net8.0/BulkyWeb.AssemblyInfo.cs
+/Users/ganna/Desktop/BulkyWeb/obj/Debug/net8.0/BulkyWeb.csproj.CoreCompileInputs.cache
+/Users/ganna/Desktop/BulkyWeb/obj/Debug/net8.0/BulkyWeb.MvcApplicationPartsAssemblyInfo.cache
+/Users/ganna/Desktop/BulkyWeb/obj/Debug/net8.0/BulkyWeb.RazorAssemblyInfo.cache
+/Users/ganna/Desktop/BulkyWeb/obj/Debug/net8.0/BulkyWeb.RazorAssemblyInfo.cs
