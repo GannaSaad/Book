@@ -3,10 +3,10 @@ using Book.Data.data;
 
 using Book.Models.Models;
 
-
-
-namespace BulkyWeb.Controllers
+namespace Book.Areas.Admin.Controllers
 {
+    [Area("Admin")]
+
     public class CategoryController : Controller
     {
         private readonly ApplicationDbContext _context;

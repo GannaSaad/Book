@@ -1,0 +1,10 @@
+\bin/
+obj/
+*.user
+*.suo
+*.swp
+*.tmp
+*.db
+*.DS_Store
+
+
